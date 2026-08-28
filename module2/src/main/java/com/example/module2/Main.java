@@ -5,3 +5,5 @@ public class Main {
         System.out.println("Hello from Module 2!");
     }
 }
+
+// this is a change commited for module2
